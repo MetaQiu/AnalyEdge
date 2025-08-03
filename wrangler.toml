@@ -1,0 +1,28 @@
+name = "analyedge"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# 环境变量配置
+[vars]
+# 可以在这里添加环境变量，例如：
+# API_VERSION = "1.0.0"
+# DEBUG = "false"
+
+# D1 数据库配置
+[[d1_databases]]
+binding = "DB" # available in your Worker on env.DB
+database_name = "analyedge_analytics"
+database_id = "<unique-ID-for-your-database>"
+
+# 构建配置
+[build]
+command = ""
+
+# 部署配置
+[env.production]
+# 生产环境特定配置
+# vars = { DEBUG = "false" }
+
+[env.staging]
+# 测试环境特定配置
+# vars = { DEBUG = "true" }
